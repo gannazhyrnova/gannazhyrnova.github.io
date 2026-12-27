@@ -1,6 +1,6 @@
 # Technical Writing
 
-I wrote these three user guides for people who develop and evaluate food formulations. Each excerpt shows how I organize a procedure around a decision the reader needs to make.
+My work includes bilingual online help for dental teams and three user guide excerpts for food formulation software. The final sample shows how I would document a CSV export in a fictional CRM.
 
 ## Dental Space One
 
@@ -41,7 +41,11 @@ terminology, structure, and instructional content.
 
 ---
 
-## Convert Quantity
+## Food formulation software
+
+I wrote these guides for people who develop and evaluate food formulations. Each excerpt starts with a decision the reader needs to make.
+
+### Convert Quantity
 
 **When a batch size changes, which ingredients should change with it?**
 
@@ -49,7 +53,7 @@ A formulator can adjust every ingredient or change the quantity of just one. I p
 
 [Read Convert Quantity · PDF, 8 pages](https://drive.google.com/file/d/16jPTw4v8lQ546PhdqKFuwPr5oky3NmWN/view?usp=sharing){ .portfolio-button }
 
-## Design by Intent (DBI)
+### Design by Intent (DBI)
 
 **Which nutrients should the team track as the recipe changes?**
 
@@ -57,7 +61,7 @@ I show readers how to add nutrients to the **Targets and Limits** panel, revise 
 
 [Read Design by Intent · PDF, 6 pages](https://drive.google.com/file/d/1QxXj-_DY7VlQx2PLknVANnJEWFHnNiC6/view?usp=sharing){ .portfolio-button }
 
-## Nutri-Score
+### Nutri-Score
 
 **How do scoring rules become a result for a particular product?**
 

@@ -163,14 +163,6 @@ I edit English documentation for Rocky Linux on GitHub and translate it into Ukr
 
 ### Technical Communicator (tekom) — Professional Level
 
-tekom Deutschland e.V., Germany
-
-March 2025 – March 2030
-
-## Professional Certification
-
-### Technical Communicator (tekom) — Professional Level
-
 **tekom Deutschland e.V., Germany**
 
 March 2025 – March 2030

@@ -200,6 +200,7 @@ Based in Kyiv, Ukraine.
 Available for remote opportunities, freelance projects,
 and international collaboration.
 
-[Visit my GitHub profile](https://github.com/gannazhyrnova){ .portfolio-button }
+[Contact Me](contact.md){ .portfolio-button }
+[View GitHub](https://github.com/gannazhyrnova){ .portfolio-button .outline-button }
 
 </div>

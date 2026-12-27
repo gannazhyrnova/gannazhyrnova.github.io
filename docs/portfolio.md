@@ -5,13 +5,9 @@ hide:
 
 # Portfolio
 
-Explore selected examples of my work in technical writing,
-editing, localization, software testing, and documentation
-management.
+Start with a [bilingual user guide](portfolio/technical-writing.md#dental-space-one), [my edits to Rocky Linux documentation](open-source.md) or [an API reference](portfolio/api-documentation.md).
 
-This collection includes open-source contributions,
-academic projects, and independently developed writing
-samples that demonstrate my professional skills.
+The collection includes commercial work, open-source contributions and university projects. The Visit Desk examples follow one fictional CRM feature from requirements through testing, documentation and training.
 
 <div class="expertise-grid portfolio-grid" markdown>
 
@@ -21,8 +17,7 @@ samples that demonstrate my professional skills.
 
 ### [Technical Writing](portfolio/technical-writing.md)
 
-User guides, step-by-step instructions, troubleshooting
-procedures, and software documentation.
+Bilingual help for dental teams, three food formulation guides and a CRM troubleshooting example.
 
 [View sample →](portfolio/technical-writing.md)
 
