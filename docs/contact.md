@@ -17,9 +17,11 @@ I’m available for remote roles and freelance projects in technical writing, ed
 
 ### Email
 
-For project inquiries and job opportunities, email me at
+For project inquiries and job opportunities, write to
 
 [ann.zhirnova@gmail.com](mailto:ann.zhirnova@gmail.com)
+
+[Send an email →](mailto:ann.zhirnova@gmail.com)
 
 </div>
 

@@ -1,0 +1,25 @@
+<link rel="stylesheet" href="{{ 'stylesheets/contact.css' | url }}">
+<dialog id="contact-dialog" aria-labelledby="message-title" aria-describedby="message-hint">
+  <div class="message-head">
+    <h2 id="message-title">Send me a message</h2>
+    <button type="button" aria-label="Close" data-dismiss>×</button>
+  </div>
+  <form method="dialog">
+    <p id="message-hint">Your email app will open a draft. Review it and press Send there.</p>
+    <fieldset>
+      <label>Your name<input name="name" autocomplete="name" required maxlength="100" autofocus></label>
+      <label>Email address<input type="email" name="email" autocomplete="email" required maxlength="254"></label>
+      <label class="full">Company (optional)<input name="company" autocomplete="organization" maxlength="120"></label>
+      <label class="full">Subject<input name="subject" required maxlength="150"></label>
+      <label class="full">Message<textarea name="message" required rows="4" maxlength="4000"></textarea></label>
+      <input type="checkbox" name="botcheck" hidden tabindex="-1" autocomplete="off">
+    </fieldset>
+    <div class="message-actions">
+      <button class="portfolio-button" type="submit">Open email app</button>
+      <button type="button" class="portfolio-button outline-button" data-dismiss>Cancel</button>
+    </div>
+  </form>
+  <p role="status" tabindex="-1"></p>
+  <a href="mailto:ann.zhirnova@gmail.com">ann.zhirnova@gmail.com</a>
+</dialog>
+<script defer src="{{ 'javascripts/contact.js' | url }}"></script>

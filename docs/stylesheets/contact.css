@@ -1,0 +1,57 @@
+#contact-dialog {
+  margin: auto;
+  width: min(94vw, 31rem);
+  max-width: 96vw;
+  max-height: 92vh;
+  max-height: 92dvh;
+  padding: clamp(16px, 4vw, 32px);
+  color: var(--md-default-fg-color);
+  background: var(--card-background);
+  border: 1px solid var(--border-color);
+  border-top: 4px solid var(--highlight-color);
+  border-radius: 16px;
+  box-shadow: 0 20px 60px #08152c40;
+  overflow: auto;
+  overscroll-behavior: contain;
+  font-size: .8rem;
+}
+#contact-dialog::backdrop { background: #08152ca6; }
+html:has(#contact-dialog[open]) { overflow: hidden; }
+#contact-dialog .message-head, #contact-dialog .message-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+#contact-dialog .message-actions { justify-content: flex-start; margin: 18px 0 12px; }
+#contact-dialog h2 { margin: 0; font-size: clamp(18px, 5vw, 25px); }
+#contact-dialog button { cursor: pointer; min-height: 42px; }
+#contact-dialog .message-head button { font-size: 26px; width: 40px; color: var(--highlight-color); }
+#contact-dialog p { margin: 8px 0 16px; color: var(--secondary-text); }
+#contact-dialog [role=status]:empty { display: none; }
+#contact-dialog fieldset { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; border: 0; padding: 0; margin: 0; min-width: 0; }
+#contact-dialog .full { grid-column: 1/-1; }
+#contact-dialog label { font-weight: 600; min-width: 0; }
+#contact-dialog label input, #contact-dialog textarea {
+  display: block;
+  margin-top: 4px;
+  width: 100%;
+  min-height: 42px;
+  border: 1px solid var(--secondary-text);
+  border-radius: 7px;
+  background: var(--md-default-bg-color);
+  color: inherit;
+  padding: 9px 12px;
+  line-height: 1.4;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 400;
+  resize: vertical;
+}
+#contact-dialog :focus-visible { outline: 2px solid var(--highlight-color); outline-offset: 2px; }
+#contact-dialog button:disabled { opacity: .65; cursor: wait; }
+@media(max-width: 540px) {
+  #contact-dialog fieldset { grid-template-columns: minmax(0,1fr); }
+  #contact-dialog .portfolio-button { padding: 10px 14px; }
+}

@@ -26,3 +26,10 @@
     {% endif %}
   {% endif %}
 {% endblock %}
+
+{% block content %}
+  {{ super() }}
+  {% if page and page.url == 'contact/' %}
+    {% include "contact-dialog.html" %}
+  {% endif %}
+{% endblock %}
