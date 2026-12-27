@@ -1,64 +1,34 @@
 ---
+description: "Explore Anna Zhyrnova’s software guides, Rocky Linux edits, English–Ukrainian documentation and API examples. Download her résumé or get in touch."
 hide:
   - navigation
   - toc
 ---
 
-<div class="hero">
+<div class="hero" markdown>
 
-<div class="hero-content">
+<div class="hero-content" markdown>
 
-<div class="hero-intro">Hello, I'm</div>
+# Anna Zhyrnova
 
-<h1>Anna Zhyrnova</h1>
+<div class="hero-role">Technical Writer · Technical Editor · Localization Specialist</div>
 
-<div class="hero-role">
-Technical Writer · Technical Editor · Localization Specialist
-</div>
+<div class="certification-status">Technical Communicator (tekom) · Professional Level</div>
 
-<div class="certification-status">
-✓ Certified Technical Communicator (tekom) · Professional Level
-</div>
+<p class="hero-description">I’ve spent 18+ years writing software guides for users and administrators. My work includes bilingual help for dental teams and documentation for pharmaceutical CRM and government systems.</p>
 
-<p class="hero-description">
-I help people understand complex software through clear,
-accurate, and accessible documentation.
-</p>
+<div class="hero-buttons" markdown="block">
 
-<p class="hero-description">
-With over 18 years of experience in technical communication,
-I create documentation for software products, enterprise
-applications, and government information systems.
-</p>
-
-<p class="hero-description">
-I also contribute to Rocky Linux as a technical editor
-and Ukrainian translator and am currently pursuing a
-master's degree in Technical Communication and Localization
-at the University of Strasbourg.
-</p>
-
-<div class="hero-buttons">
-
-<a href="portfolio/" class="portfolio-button">
-View Portfolio
-</a>
-
-<a href="files/Anna-Zhyrnova-CV.pdf"
-class="portfolio-button outline-button" download>
-Download Resume
-</a>
-
-<a href="contact/" class="portfolio-button outline-button">
-Contact Me
-</a>
+[View Portfolio](portfolio.md){ .portfolio-button }
+[Download Resume](files/Anna-Zhyrnova-CV.pdf){ .portfolio-button .outline-button download }
+[Contact Me](contact.md){ .portfolio-button .outline-button }
 
 </div>
 
 </div>
 
 <div class="hero-photo">
-<img src="assets/images/anna-zhyrnova.jpg"
+<img width="528" height="597" src="assets/images/anna-zhyrnova.jpg"
 alt="Anna Zhyrnova, Technical Writer">
 </div>
 
@@ -66,81 +36,7 @@ alt="Anna Zhyrnova, Technical Writer">
 
 ---
 
-<h2 class="section-title" id="expertise">Areas of Expertise</h2>
-
-<div class="expertise-grid" markdown>
-
-<div class="expertise-card" markdown>
-
-:material-file-document-edit-outline:
-
-### Technical Writing
-
-User guides, administrator guides, online help, SOPs,
-and knowledge bases for software products.
-
-</div>
-
-<div class="expertise-card" markdown>
-
-:material-api:
-
-### API Documentation
-
-API references, endpoint descriptions, request and
-response examples, and integration instructions.
-
-</div>
-
-<div class="expertise-card" markdown>
-
-:material-source-branch:
-
-### Docs as Code
-
-Documentation workflows using Markdown, Git,
-GitHub, MkDocs, and Visual Studio Code.
-
-</div>
-
-<div class="expertise-card" markdown>
-
-:material-text-box-check-outline:
-
-### Technical Editing
-
-Proofreading, content restructuring, terminology
-management, and documentation quality assurance.
-
-</div>
-
-<div class="expertise-card" markdown>
-
-:material-translate:
-
-### Localization & Translation
-
-English-to-Ukrainian translation, multilingual
-documentation, UI localization, and linguistic review.
-
-</div>
-
-<div class="expertise-card" markdown>
-
-:material-school-outline:
-
-### Instructional Design
-
-Training materials, step-by-step tutorials,
-e-learning scenarios, and educational content.
-
-</div>
-
-</div>
-
----
-
-<h2 class="section-title">Featured Projects</h2>
+<h2 class="section-title">Featured projects</h2>
 
 <div class="expertise-grid" markdown>
 
@@ -155,7 +51,7 @@ e-learning scenarios, and educational content.
 Bilingual user documentation for a dental laboratory
 management platform, available in English and Ukrainian.
 
-[Explore project →](portfolio/technical-writing.md#dental-space-one)
+[Read the bilingual guide →](portfolio/technical-writing.md#dental-space-one)
 
 </div>
 
@@ -170,7 +66,7 @@ management platform, available in English and Ukrainian.
 Technical editing, documentation review, and Ukrainian
 translation for an international open-source community.
 
-[Explore project →](open-source.md)
+[Review my contributions →](open-source.md)
 
 </div>
 
@@ -180,16 +76,98 @@ translation for an international open-source community.
 
 ### [Nextcloud Files](portfolio/api-documentation.md)
 
-**Academic Project**
+**University project**
 
 User documentation and an interactive OpenAPI reference
 for file sharing and access management.
 
-[Explore project →](portfolio/api-documentation.md)
+[Explore the API reference →](portfolio/api-documentation.md)
 
 </div>
 
 </div>
+
+<div class="proof-strip" markdown>
+
+**Rocky Linux · 245 merged pull requests as of December 2026**
+
+Since February 2024, I’ve edited English documentation and contributed Ukrainian translations. [Review the Git edits](open-source.md#before-after) or [browse the Ukrainian documentation](https://docs.rockylinux.org/uk/).
+
+</div>
+
+<h2 class="section-title" id="expertise">Expertise</h2>
+
+<div class="expertise-grid" markdown>
+
+<div class="expertise-card" markdown>
+
+:material-file-document-edit-outline:
+
+### [Technical Writing](portfolio/technical-writing.md)
+
+User guides, administrator guides, online help, SOPs,
+and knowledge bases for software products.
+
+</div>
+
+<div class="expertise-card" markdown>
+
+:material-api:
+
+### [API Documentation](portfolio/api-documentation.md)
+
+API references, endpoint descriptions, request and
+response examples, and integration instructions.
+
+</div>
+
+<div class="expertise-card" markdown>
+
+:material-source-branch:
+
+### [Docs as Code](portfolio/docs-as-code.md)
+
+Documentation workflows using Markdown, Git,
+GitHub, MkDocs, and Visual Studio Code.
+
+</div>
+
+<div class="expertise-card" markdown>
+
+:material-text-box-check-outline:
+
+### [Technical Editing](portfolio/technical-editing.md)
+
+Proofreading, content restructuring, terminology
+management, and documentation quality assurance.
+
+</div>
+
+<div class="expertise-card" markdown>
+
+:material-translate:
+
+### [Localization & Translation](portfolio/localization.md)
+
+English-to-Ukrainian translation, multilingual
+documentation, UI localization, and linguistic review.
+
+</div>
+
+<div class="expertise-card" markdown>
+
+:material-school-outline:
+
+### [Instructional Design](portfolio/instructional-design.md)
+
+Training materials, step-by-step tutorials,
+e-learning scenarios, and educational content.
+
+</div>
+
+</div>
+
+---
 
 <div class="contact-section" markdown>
 

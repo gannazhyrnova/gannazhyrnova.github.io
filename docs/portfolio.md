@@ -1,4 +1,5 @@
 ---
+description: "Browse ten areas of work, including commercial help, technical editing, API documentation, Ukrainian localization, training and testing."
 hide:
   - toc
 ---
@@ -13,69 +14,25 @@ The collection includes commercial work, open-source contributions and universit
 
 <div class="expertise-card" markdown>
 
-**Writing Sample**
+**Commercial work**
 
-### [Technical Writing](portfolio/technical-writing.md)
+### Technical Writing
 
-Bilingual help for dental teams, three food formulation guides and a CRM troubleshooting example.
+Compare bilingual guides for dental teams and read three excerpts from food formulation manuals.
 
-[View sample →](portfolio/technical-writing.md)
-
-</div>
-
-<div class="expertise-card" markdown>
-
-**Writing Sample**
-
-### [Release Notes](portfolio/release-notes.md)
-
-Release notes for web and mobile applications,
-administrative interfaces, and APIs, tailored
-to different audiences.
-
-[View sample →](portfolio/release-notes.md)
+[Read user guides →](portfolio/technical-writing.md)
 
 </div>
 
 <div class="expertise-card" markdown>
 
-**Academic Project**
+**Editing samples**
 
-### [API Documentation](portfolio/api-documentation.md)
+### Technical Editing & Proofreading
 
-Nextcloud file-sharing API documentation with
-OpenAPI specifications, request examples,
-and response descriptions.
+Compare eight short edits and a full support article, with the reasoning behind each change.
 
-[View sample →](portfolio/api-documentation.md)
-
-</div>
-
-<div class="expertise-card" markdown>
-
-**Academic Project**
-
-### [Docs as Code](portfolio/docs-as-code.md)
-
-Docker documentation developed collaboratively
-using GitHub Wiki, Markdown, and peer review
-workflows.
-
-[View sample →](portfolio/docs-as-code.md)
-
-</div>
-
-<div class="expertise-card" markdown>
-
-**Editing Sample**
-
-### [Technical Editing & Proofreading](portfolio/technical-editing.md)
-
-Before-and-after editing examples demonstrating
-improvements in clarity, readability, structure,
-and technical accuracy.
-
-[View sample →](portfolio/technical-editing.md)
+[Compare editing examples →](portfolio/technical-editing.md)
 
 </div>
 
@@ -83,69 +40,95 @@ and technical accuracy.
 
 **English → Ukrainian**
 
-### [Localization & Translation](portfolio/localization.md)
+### Localization & Translation
 
-Software localization samples covering interface
-strings, error messages, terminology, and
-pluralization.
+Follow the same task in two languages and see how I handle interface labels and Ukrainian plurals.
 
-[View sample →](portfolio/localization.md)
+[Explore localization samples →](portfolio/localization.md)
 
 </div>
 
 <div class="expertise-card" markdown>
 
-**Training Sample**
+**Writing samples**
 
-### [Instructional Design](portfolio/instructional-design.md)
+### Release Notes
 
-Training scenarios, learning objectives,
-practical exercises, and knowledge assessments
-for software users.
+See how release notes change for mobile users, administrators and developers.
 
-[View sample →](portfolio/instructional-design.md)
+[Read release notes →](portfolio/release-notes.md)
 
 </div>
 
 <div class="expertise-card" markdown>
 
-**Case Study**
+**Team and personal projects**
 
-### [Knowledge Management](portfolio/knowledge-management.md)
+### Docs as Code
 
-Knowledge base structures, content organization,
-information architecture, and documentation
-maintenance strategies.
+Explore the Docker Wiki review process and the publishing workflow behind this site.
 
-[View sample →](portfolio/knowledge-management.md)
+[Follow the publishing workflow →](portfolio/docs-as-code.md)
 
 </div>
 
 <div class="expertise-card" markdown>
 
-**Testing Sample**
+**University project**
 
-### [Software Testing](portfolio/software-testing.md)
+### API Documentation
 
-Manual test cases, test scenarios, expected
-results, and sample bug reports for software
-applications.
+Trace a Nextcloud share ID across two API operations in an interactive OpenAPI reference.
 
-[View sample →](portfolio/software-testing.md)
+[Explore the API reference →](portfolio/api-documentation.md)
 
 </div>
 
 <div class="expertise-card" markdown>
 
-**Case Study**
+**Case study**
 
-### [Business & Functional Documentation](portfolio/functional-documentation.md)
+### Knowledge Management
 
-Functional requirements, user stories,
-business rules, acceptance criteria,
-and feature specifications.
+See how a help center routes three different support questions about CSV exports.
 
-[View sample →](portfolio/functional-documentation.md)
+[Explore the help center design →](portfolio/knowledge-management.md)
+
+</div>
+
+<div class="expertise-card" markdown>
+
+**Training sample**
+
+### Instructional Design
+
+Try a five-minute lesson on detecting missing records in a monthly report.
+
+[Review the lesson →](portfolio/instructional-design.md)
+
+</div>
+
+<div class="expertise-card" markdown>
+
+**Testing sample**
+
+### Software Testing
+
+Inspect six manual tests and a simulated defect report for a filtered export.
+
+[Review test cases →](portfolio/software-testing.md)
+
+</div>
+
+<div class="expertise-card" markdown>
+
+**Case study**
+
+### Business & Functional Documentation
+
+Trace a user story through business rules, acceptance criteria and test cases.
+
+[Read the feature specification →](portfolio/functional-documentation.md)
 
 </div>
 

@@ -1,3 +1,7 @@
+---
+description: "Compare bilingual guides for dental teams and read three excerpts from food formulation manuals."
+---
+
 # Technical Writing
 
 My work includes bilingual online help for dental teams and three user guide excerpts for food formulation software. The final sample shows how I would document a CSV export in a fictional CRM.
@@ -36,14 +40,16 @@ terminology, structure, and instructional content.
 
 ### Complete documentation
 
-[English User Guide](https://docs.dentalspaceone.com/en/guides/laboratory/01-introduction/){ .portfolio-button }
-[Ukrainian User Guide](https://docs.dentalspaceone.com/uk/guides/laboratory/01-introduction/){ .portfolio-button .outline-button }
+[English user guide](https://docs.dentalspaceone.com/en/reference/160-start/?role=lab){ .portfolio-button }
+[Ukrainian user guide](https://docs.dentalspaceone.com/uk/reference/160-start/?role=lab){ .portfolio-button .outline-button }
 
 ---
 
 ## Food formulation software
 
-I wrote these guides for people who develop and evaluate food formulations. Each excerpt starts with a decision the reader needs to make.
+**My role** · Technical writer for an enterprise food formulation application.
+
+I wrote these English user guides for product developers and formulation specialists. Each excerpt addresses a decision that affects a recipe or its nutritional evaluation.
 
 ### Convert Quantity
 
@@ -70,6 +76,12 @@ This guide connects two parts of the workflow. I explain how to define the scori
 [Read Nutri-Score · PDF, 11 pages](https://drive.google.com/file/d/1Y1ShDe5GmJhniYQ5JtcOnUTNLIoSjk-6/view?usp=sharing){ .portfolio-button }
 
 ---
+
+## Proxima CRM
+
+**Commercial project · Web and mobile documentation**
+
+I wrote multilingual guides for field representatives and managers. The guides covered scheduling visits, checking progress against a cycle plan and reading reports. The following example uses a fictional application and data.
 
 ## Visit Desk · CRM writing sample
 

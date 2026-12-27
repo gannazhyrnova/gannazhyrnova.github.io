@@ -1,11 +1,12 @@
 ---
+description: "Compare eight short edits and a full support article, with the reasoning behind each change."
 hide:
   - toc
 ---
 
 # Technical Editing & Proofreading
 
-A reader following a procedure needs to know what to do, what the software will do next, and how to tell whether the task worked. These eight examples show how I edit for those questions, from a single sentence to the structure of a help topic.
+A reader following a procedure needs to know what to do, what the software will do next, and how to tell whether the task worked. Eight short examples and a [full editing exercise](#editing-a-support-article) show how I approach those questions.
 
 The first example uses wording from a Git documentation draft. The other examples are editing exercises created for this portfolio. The CRM examples use Visit Desk, a fictional product.
 
@@ -217,5 +218,46 @@ I corrected subject–verb agreement in “file contains” and “application k
 
 ---
 
-[View Rocky Linux contributions](../open-source.md){ .portfolio-button }
-[Back to portfolio](../portfolio.md){ .portfolio-button .outline-button }
+## Editing a support article
+
+**Independent writing sample · Visit Desk**
+
+A team lead has downloaded a monthly report that looks incomplete. The draft mixes permissions, export scope and spreadsheet settings. My goal is to help the reader decide whether the file is safe to send.
+
+### Original version
+
+> **Information concerning the visit report**
+>
+> Visits can be downloaded by clicking the export option in the Visits area and then downloading the file. In some situations it might be necessary to contact your administrator if you are not able to export, although this may also be because there are no results. You can change the date range if necessary. It is important to note that leading zeros can sometimes be removed by the application that you are using to view the data.
+>
+> The number of results should be checked. For example, if there are 38 visits, you might only see 25. The file is expected to include the visits on other pages as well. You can cancel the operation if the numbers are different. The selected month and visit status are also important when preparing monthly reports, as the correct number of rows does not necessarily mean that the correct data has been downloaded.
+>
+> If you experience any difficulties, check your filters and try again. If the issue persists, contact support. You should not send any unnecessary customer information.
+
+### Edited version
+
+#### Check a visit report before sharing it
+
+Open **Visits** and select the month and status your manager requested. Select **Apply** and note the total above the list. If the list shows 1–25 of 38, you should receive 38 visits.
+
+1. Select **Export CSV**. Compare the total in the dialog with the total above the list.
+2. If the counts differ, select **Cancel** and check the filters. If they match, select **Download**.
+3. Import **Visit ID** as text to preserve leading zeros.
+4. Count the data rows. Exclude the header. For 38 visits, expect 39 spreadsheet rows including the header.
+5. Check the dates and statuses. If any visit falls outside the requested filters, hold the report.
+
+#### If something goes wrong
+
+- **Export CSV is unavailable.** Check for matching visits. If results appear, ask your administrator to check your export permission.
+- **Rows are missing.** Repeat the export with the same filters. If the counts still differ, send support the expected count, actual count and page size. Leave out customer details.
+
+### Editorial decisions
+
+| Change | Reason |
+| --- | --- |
+| Separated the two totals | The first check happens before download. The second requires the file. |
+| Replaced “the export option” with the button label | Readers can verify they are using the right control. |
+| Moved spreadsheet settings to the import step | Readers need to preserve zeros before opening the data. |
+| Split troubleshooting by symptom | The team lead can distinguish a permission issue from missing rows. |
+
+[Review the related test cases](software-testing.md) · [View Rocky Linux contributions](../open-source.md) · [All work samples](../portfolio.md)

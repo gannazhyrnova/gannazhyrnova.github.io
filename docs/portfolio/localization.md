@@ -1,3 +1,7 @@
+---
+description: "Follow the same task in two languages and see how I handle interface labels and Ukrainian plurals."
+---
+
 # Localization & Translation
 
 ## Dental Space One
@@ -16,7 +20,7 @@ of the software interface in both languages.
 
 | English | Ukrainian |
 |---|---|
-| [Start Here](https://docs.dentalspaceone.com/en/guides/laboratory/01-introduction/) | [Початок](https://docs.dentalspaceone.com/uk/guides/laboratory/01-introduction/) |
+| [Getting started with Dental Space One](https://docs.dentalspaceone.com/en/reference/160-start/?role=lab) | [Початок роботи з Dental Space One](https://docs.dentalspaceone.com/uk/reference/160-start/?role=lab) |
 | [Create an order](https://docs.dentalspaceone.com/en/reference/01-addorder/) | [Створити замовлення](https://docs.dentalspaceone.com/uk/reference/01-addorder/) |
 
 ### Areas of focus
@@ -27,8 +31,8 @@ of the software interface in both languages.
 - Consistent document structure and formatting.
 - Adaptation of technical content for the target audience.
 
-[English documentation](https://docs.dentalspaceone.com/en/guides/laboratory/01-introduction/){ .portfolio-button }
-[Ukrainian documentation](https://docs.dentalspaceone.com/uk/guides/laboratory/01-introduction/){ .portfolio-button .outline-button }
+[English documentation](https://docs.dentalspaceone.com/en/reference/160-start/?role=lab){ .portfolio-button }
+[Ukrainian documentation](https://docs.dentalspaceone.com/uk/reference/160-start/?role=lab){ .portfolio-button .outline-button }
 
 ---
 

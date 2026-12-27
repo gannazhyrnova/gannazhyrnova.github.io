@@ -1,4 +1,5 @@
-﻿---
+---
+description: "Learn how Anna Zhyrnova tests procedures, adapts guides for different readers and applies her experience in software and technical communication."
 hide:
   - navigation
   - toc
@@ -6,129 +7,37 @@ hide:
 
 # About Me
 
-I'm Anna Zhyrnova, a Technical Writer, Technical Editor,
-and Localization Specialist based in Kyiv, Ukraine.
+I’m a technical writer based in Kyiv, Ukraine. I’ve worked as the only writer on a product and as part of teams of developers, testers and subject matter experts.
 
-For over 18 years, I have been helping people understand
-and use software through clear, accurate, and accessible
-documentation.
+## How I work
 
-Throughout my career, I have worked both independently
-as the sole technical writer on a project and as part of
-cross-functional teams, collaborating with developers,
-business analysts, QA engineers, product managers,
-and subject matter experts.
+I start by doing the task. If a button is missing, I check the account permissions and product configuration before I write the first step. My experience in software testing and user support helps me anticipate where readers may get stuck.
 
-My experience extends beyond writing. I have also been
-involved in software testing, end-user support, content
-localization, technical editing, and knowledge management.
-These experiences help me understand where users encounter
-difficulties and how documentation can address them.
+For example, when a formulator changes the size of a batch, the software can adjust one ingredient or all of them. In [Convert Quantity](portfolio/technical-writing.md#convert-quantity), I separated those paths so readers can choose the right procedure before they change a recipe.
 
----
+## Professional highlights
 
-## My Approach
+- **18+ years** writing software documentation for commercial and public sector systems.
+- **English and Ukrainian** user guides for [Dental Space One](portfolio/technical-writing.md#dental-space-one).
+- **Open source** editing and translation for [Rocky Linux](open-source.md).
+- **Professional certification** from tekom and two MSc degrees in technical fields.
 
-I believe that good documentation starts with understanding
-the people who will use it.
+## Industry experience
 
-Before writing a procedure, I explore the product, test
-the workflow, and identify what users need to accomplish.
-I pay particular attention to prerequisites, expected
-results, terminology, and potential points of confusion.
+| Sector | What I documented |
+| --- | --- |
+| Pharmaceutical technology | Visit scheduling, cycle planning and reporting in web and mobile CRM applications |
+| Food technology | Ingredient quantities, nutrient targets and scoring rules in formulation software |
+| Dental technology | Order workflows for dental laboratories and dentists |
+| Government systems | Citizen registration, document issuance and work permits for non-residents |
 
-My approach is based on five principles:
+[View my work history](resume.md#professional-experience)
 
-- **Clarity** — Make complex information easy to understand.
-- **Accuracy** — Verify instructions against actual product behavior.
-- **Consistency** — Maintain consistent terminology, structure, and style.
-- **Usability** — Help readers find information and complete their tasks.
-- **Maintainability** — Organize content so that teams can update and reuse it.
-
----
-
-## Professional Experience
-
-<div class="expertise-grid" markdown>
-
-<div class="expertise-card" markdown>
-
-:material-monitor-dashboard:
-
-### Enterprise Software
-
-User and administrator documentation for enterprise
-applications, SaaS products, and business management systems.
-
-</div>
-
-<div class="expertise-card" markdown>
-
-:material-medical-bag:
-
-### Pharmaceutical Technology
-
-Multilingual documentation for web and mobile CRM
-applications, reporting tools, and pharmaceutical
-sales force management solutions.
-
-</div>
-
-<div class="expertise-card" markdown>
-
-:material-bank-outline:
-
-### Government Systems
-
-Technical and operational documentation for citizen
-registration, document issuance, and employment
-permit management systems.
-
-</div>
-
-<div class="expertise-card" markdown>
-
-:material-translate:
-
-### Localization
-
-Software localization, multilingual documentation,
-translation, proofreading, and terminology management.
-
-</div>
-
-<div class="expertise-card" markdown>
-
-:material-test-tube:
-
-### Software Testing
-
-Manual and end-to-end testing, verification of documented
-workflows, preparation of testing procedures,
-and identification of inconsistencies.
-
-</div>
-
-<div class="expertise-card" markdown>
-
-:material-school-outline:
-
-### Customer Education
-
-Training materials, step-by-step tutorials, instructional
-content, and e-learning scenarios for software users.
-
-</div>
-
-</div>
-
----
-
-## Tools & Technologies
+## Tools and technologies
 
 | Category | Tools and Technologies |
 |---|---|
-| Documentation | Confluence, Google Docs, Microsoft Word, Doc-To-Help |
+| Documentation | Confluence, Google Docs, Microsoft Word, Doc-to-Help |
 | Docs as Code | Markdown, Git, GitHub, MkDocs, Visual Studio Code |
 | Project Management | Jira, Confluence |
 | Localization & QA | Crowdin |
@@ -139,7 +48,7 @@ content, and e-learning scenarios for software users.
 
 ---
 
-## Professional Certification
+## Professional certification
 
 <div class="certification-card" markdown>
 
@@ -185,22 +94,7 @@ and Localization (TCLoc)**
 
 France · In progress
 
-My studies focus on technical communication,
-localization, information architecture, content
-management, and emerging technologies.
-
-#### Research Focus
-
-*How is AI transforming the workflow and professional
-practices of technical writers in software development
-organizations?*
-
-My research examines how technical writers integrate
-artificial intelligence into their workflows and how
-these changes affect productivity, documentation
-quality, and professional responsibilities.
-
-[Explore My Research](articles.md){ .portfolio-button }
+My [master’s research](articles.md) focuses on how AI changes the work of technical writers in software development teams.
 
 ### National Technical University of Ukraine
 
@@ -215,11 +109,9 @@ Kyiv, Ukraine
 
 ---
 
-## Additional Professional Development
+## Professional development
 
-I continue to expand my professional skills through
-specialized courses in technical communication,
-instructional design, and software documentation.
+
 
 | Course | Provider | Year |
 |---|---|---|
@@ -232,53 +124,9 @@ instructional design, and software documentation.
 
 ---
 
-## Open Source Contributions
+## Professional interests
 
-### Rocky Linux
+I’m interested in structured authoring, documentation automation and ways to verify AI-assisted drafts. I also edit English guides and translate them into Ukrainian in Crowdin.
 
-**Technical Editor and Ukrainian Translator**
-
-I contribute to the Rocky Linux documentation project
-by reviewing English-language technical content and
-translating documentation into Ukrainian.
-
-My contributions include:
-
-- Reviewing technical instructions for clarity and accuracy.
-- Improving readability and content structure.
-- Translating technical documentation into Ukrainian using Crowdin.
-- Reviewing English-language documentation through GitHub.
-- Collaborating with international open-source contributors.
-
-[Explore Rocky Linux Documentation](https://docs.rockylinux.org/){ .portfolio-button }
-
----
-
-## Professional Interests
-
-I am particularly interested in the intersection of
-technical communication, technology, and user experience.
-
-My current professional interests include:
-
-- AI-assisted technical writing and content validation.
-- Documentation automation.
-- Docs-as-code workflows.
-- Information architecture.
-- Localization and multilingual content management.
-- Knowledge management.
-- Customer education and instructional design.
-
----
-
-<div class="contact-section" markdown>
-
-## Explore My Work
-
-Discover examples of my documentation, technical editing,
-localization, and open-source contributions.
-
-[View Portfolio](portfolio.md){ .portfolio-button }
-[View Resume](resume.md){ .portfolio-button .outline-button }
-
-</div>
+[Explore my portfolio](portfolio.md){ .portfolio-button }
+[Read my research](articles.md){ .portfolio-button .outline-button }

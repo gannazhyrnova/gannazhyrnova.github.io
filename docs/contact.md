@@ -1,4 +1,5 @@
 ---
+description: "Contact Anna Zhyrnova in Kyiv about remote technical writing, editing, training and English-to-Ukrainian localization projects."
 hide:
   - navigation
   - toc
@@ -18,10 +19,9 @@ communication, documentation, and localization.
 
 ### Email
 
-For job opportunities, project inquiries,
-and professional collaboration.
+For project inquiries and job opportunities, email me at
 
-[Send an email →](mailto:ann.zhirnova@gmail.com)
+[ann.zhirnova@gmail.com](mailto:ann.zhirnova@gmail.com)
 
 </div>
 
@@ -68,27 +68,17 @@ open-source contributions, and repositories.
 
 ---
 
-## Areas of Collaboration
+## How I can help
 
-- Technical writing and software documentation
-- Technical editing and proofreading
-- User and administrator guides
-- API documentation
-- Knowledge base development and maintenance
-- English-to-Ukrainian localization and translation
-- Instructional design and training materials
-- Documentation review and quality assurance
-- Docs-as-code implementation
-- AI-assisted documentation and content validation
-
----
+- **Technical writing** · User guides, release notes and API references.
+- **Editing and localization** · English technical editing and English-to-Ukrainian translation.
+- **Knowledge management and training** · Help centers, tutorials and training materials.
 
 <div class="contact-section" markdown>
 
 ## Interested in working together?
 
-I would be happy to discuss your documentation needs,
-upcoming projects, or potential opportunities.
+Tell me about your product, your readers and the first task they need to complete.
 
 [Contact Me](mailto:ann.zhirnova@gmail.com){ .portfolio-button }
 [View Resume](resume.md){ .portfolio-button .outline-button }

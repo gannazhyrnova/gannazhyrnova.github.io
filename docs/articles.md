@@ -1,4 +1,5 @@
 ---
+description: "Explore eight articles on AI in technical writing based on a survey of 48 professionals across 19 countries."
 hide:
   - navigation
   - toc
@@ -10,9 +11,13 @@ hide:
 
 What happens after AI produces a first draft? In this eight-part LinkedIn series, I explore how technical writers use AI, what they check before publishing and how their responsibilities are changing.
 
-**48 survey participants · 19 countries · 8 articles**
+<ul class="survey-counts">
+<li><strong>48</strong> Survey participants</li>
+<li><strong>19</strong> Countries</li>
+<li><strong>8</strong> Published articles</li>
+</ul>
 
-For a closer look at editorial work, start with [Part 3](https://www.linkedin.com/pulse/part-three-new-review-procedures-anna-zhyrnova-46tnf). For a team lead’s perspective on workload, start with [Part 5](https://www.linkedin.com/pulse/part-5-increased-productivity-anna-zhyrnova-luv2f).
+For a closer look at verification, start with [Part 3](https://www.linkedin.com/pulse/part-three-new-review-procedures-anna-zhyrnova-46tnf). For workload and productivity, see [Part 5](https://www.linkedin.com/pulse/part-5-increased-productivity-anna-zhyrnova-luv2f).
 
 <div class="expertise-grid portfolio-grid" markdown>
 
@@ -122,11 +127,18 @@ I examine how plausible technical errors, missing details and changes in meaning
 
 **University of Strasbourg · Technical Communication and Localization (TCLoc) · In progress**
 
-My research asks how AI is transforming the workflow and professional practices of technical writers in software development organizations.
+### Research question
 
-One distinction matters throughout this study. A writer may report finishing a draft faster while spending more time verifying it. I look at both activities when interpreting what participants mean by productivity.
+How is AI transforming the workflow and professional practices of technical writers in software development organizations?
+
+### Objectives and method
+
+I surveyed 48 technical communication professionals in 19 countries. I examined where respondents use AI, which checks they perform on drafts and how they describe changes in their responsibilities.
+
+### What respondents reported
+
+Writers described faster first drafts alongside extra work checking accuracy and context. A shorter drafting stage alone tells us little about the time needed to publish a verified procedure. [Part 2](https://www.linkedin.com/pulse/part-two-growing-importance-review-validation-anna-zhyrnova-1dfuf) discusses verification, and [Part 8](https://www.linkedin.com/pulse/part-8-negative-impact-ai-anna-zhyrnova-uuhkf) examines errors that reviewers encounter.
 
 The series presents survey findings. It reflects the experiences and expectations of the participants and does not represent every documentation team.
 
 [Explore my technical editing samples](portfolio/technical-editing.md){ .portfolio-button .outline-button }
-

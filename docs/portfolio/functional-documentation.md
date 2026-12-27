@@ -1,6 +1,10 @@
+---
+description: "Trace a user story through business rules, acceptance criteria and test cases."
+---
+
 # Business & Functional Documentation
 
-**Original demonstration · Feature specification**
+**Independent writing sample · Feature specification**
 
 ## Visit Desk · Export filtered visits
 

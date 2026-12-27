@@ -1,6 +1,10 @@
+---
+description: "Inspect six manual tests and a simulated defect report for a filtered export."
+---
+
 # Software Testing
 
-**Original demonstration · Test design**
+**Independent writing sample · Test design**
 
 ## Test a filtered CSV export
 

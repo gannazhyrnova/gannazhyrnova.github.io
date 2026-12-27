@@ -1,4 +1,5 @@
 ---
+description: "Read Anna Zhyrnova’s work history, tekom certification and education, or download a two-page résumé with contact details."
 hide:
   - navigation
   - toc
@@ -13,7 +14,7 @@ hide:
 
 ## Professional summary
 
-I write software guides for customers, employees and system administrators. My work ranges from short instructions for a single task to complete manuals for enterprise software and government systems.
+I’m a tekom-certified technical communicator with 18+ years of experience documenting enterprise software, pharmaceutical CRM applications and government systems. I write in English and Ukrainian, edit Rocky Linux documentation on GitHub and maintain this portfolio with Markdown and MkDocs.
 
 **Core skills** · Software documentation, technical editing, English–Ukrainian localization, workflow testing and instructional design.
 
@@ -159,7 +160,7 @@ I edit English documentation for Rocky Linux on GitHub and translate it into Ukr
 
 [Review my contributions](open-source.md)
 
-## Professional Certification
+## Professional certification
 
 ### Technical Communicator (tekom) — Professional Level
 

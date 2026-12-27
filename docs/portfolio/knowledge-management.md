@@ -1,6 +1,10 @@
+---
+description: "See how a help center routes three different support questions about CSV exports."
+---
+
 # Knowledge Management
 
-**Original demonstration · Help center design**
+**Independent writing sample · Help center design**
 
 ## Organize help for visit exports
 

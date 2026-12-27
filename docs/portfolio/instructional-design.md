@@ -1,6 +1,10 @@
+---
+description: "Try a five-minute lesson on detecting missing records in a monthly report."
+---
+
 # Instructional Design
 
-**Original demonstration · Five-minute lesson**
+**Independent writing sample · Five-minute lesson**
 
 ## Can you trust this monthly report?
 

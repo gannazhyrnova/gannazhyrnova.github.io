@@ -1,4 +1,5 @@
 ---
+description: "Review Anna Zhyrnova’s merged Rocky Linux pull requests, compare edits to Git tutorials and explore Ukrainian documentation."
 hide:
   - navigation
   - toc
@@ -10,21 +11,18 @@ hide:
 
 **Technical Editor & Ukrainian Translator**
 
-I contribute to the Rocky Linux documentation project
-by editing English-language technical content and
-translating documentation into Ukrainian.
+I edit English guides on GitHub and translate documentation into Ukrainian in Crowdin. Working in both languages helps me spot steps that leave readers guessing which branch, file or setting to use.
 
-Working on both source content and translations helps
-me identify ambiguous instructions, inconsistent
-terminology, and information gaps that may affect
-the reader's experience.
+**245 merged pull requests** in the Rocky Linux documentation repository as of December 27, 2026. My [first merged contribution](https://github.com/rocky-linux/documentation/pull/1824) dates to February 2024.
+
+[Read Rocky Linux documentation in Ukrainian](https://docs.rockylinux.org/uk/)
 
 [Rocky Linux Documentation](https://docs.rockylinux.org/){ .portfolio-button }
 [View My Contributions](https://github.com/rocky-linux/documentation/pulls?q=is%3Apr+author%3Agannazhyrnova+is%3Amerged){ .portfolio-button .outline-button }
 
 ---
 
-## My Contributions
+## What I contribute
 
 <div class="expertise-grid" markdown>
 
@@ -66,7 +64,7 @@ documentation review workflows.
 
 ---
 
-## Selected Contributions
+## Selected contributions
 
 The following merged pull requests illustrate my
 editorial contributions to the Rocky Linux Git
@@ -83,7 +81,7 @@ documentation.
 
 ---
 
-## Before & After
+## Before & after
 
 The following examples illustrate how I improve
 technical content through editing, restructuring,
@@ -177,7 +175,7 @@ identify which branch should be active.
 
 ---
 
-## Localization Workflow
+## Localization workflow
 
 I use Crowdin to translate Rocky Linux documentation
 from English into Ukrainian.
@@ -195,28 +193,4 @@ My approach to technical translation includes:
 
 ---
 
-## Tools & Technologies
-
-- Git
-- GitHub
-- Markdown
-- Visual Studio Code
-- Crowdin
-- MkDocs
-
----
-
-## Why I Contribute
-
-Contributing to open-source documentation allows me
-to work with an international community, develop
-my technical knowledge, and make technical information
-more accessible to Ukrainian-speaking users.
-
-It also gives me opportunities to improve existing
-documentation and learn from the review practices
-of other contributors.
-
----
-
-[Explore My Portfolio](portfolio.md){ .portfolio-button }
+[Explore my portfolio](portfolio.md){ .portfolio-button }

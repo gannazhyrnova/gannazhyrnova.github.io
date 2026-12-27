@@ -5,6 +5,8 @@ site_url: https://gannazhyrnova.github.io/
 
 theme:
   name: material
+  custom_dir: overrides
+  favicon: assets/images/az.svg
   language: en
 
   font:
@@ -75,16 +77,16 @@ nav:
   - About Me: about.md
   - Portfolio:
       - Overview: portfolio.md
-      - Technical Writing: portfolio/technical-writing.md
-      - Release Notes: portfolio/release-notes.md
-      - API Documentation: portfolio/api-documentation.md
-      - Docs as Code: portfolio/docs-as-code.md
-      - Technical Editing & Proofreading: portfolio/technical-editing.md
-      - Localization & Translation: portfolio/localization.md
-      - Instructional Design: portfolio/instructional-design.md
-      - Knowledge Management: portfolio/knowledge-management.md
-      - Software Testing: portfolio/software-testing.md
-      - Business & Functional Documentation: portfolio/functional-documentation.md
+      - "Technical Writing": portfolio/technical-writing.md
+      - "Technical Editing & Proofreading": portfolio/technical-editing.md
+      - "Localization & Translation": portfolio/localization.md
+      - "Release Notes": portfolio/release-notes.md
+      - "Docs as Code": portfolio/docs-as-code.md
+      - "API Documentation": portfolio/api-documentation.md
+      - "Knowledge Management": portfolio/knowledge-management.md
+      - "Instructional Design": portfolio/instructional-design.md
+      - "Software Testing": portfolio/software-testing.md
+      - "Business & Functional Documentation": portfolio/functional-documentation.md
   - Open Source: open-source.md
   - Articles & Research: articles.md
   - Resume: resume.md

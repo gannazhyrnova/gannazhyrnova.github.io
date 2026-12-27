@@ -1,3 +1,7 @@
+---
+description: "See how release notes change for mobile users, administrators and developers."
+---
+
 # Release Notes
 
 Release notes help users understand what has changed,
@@ -18,14 +22,14 @@ and illustrative release information.
 
 ---
 
-## Example 1. Web Application
+## Example 1. Web application
 
 **Product:** Visit Desk CRM  
 **Version:** 3.8.0  
 **Release date:** June 15, 2026  
 **Audience:** Sales representatives and team managers
 
-### New Features
+### New features
 
 #### Export filtered visits
 
@@ -48,7 +52,7 @@ employee in a single operation.
 
 Previously, managers had to update each task individually.
 
-### Bug Fixes
+### Bug fixes
 
 - Fixed an issue that prevented users from saving
   visit comments containing special characters.
@@ -59,14 +63,14 @@ Previously, managers had to update each task individually.
 
 ---
 
-## Example 2. Mobile Application
+## Example 2. Mobile application
 
 **Product:** Visit Desk Mobile  
 **Version:** 4.2.0  
 **Platforms:** Android and iOS  
 **Audience:** Field representatives
 
-### New Features
+### New features
 
 #### Add tasks to your device calendar
 
@@ -88,7 +92,7 @@ waiting for synchronization.
 You can view the synchronization status even when
 your device is offline.
 
-### Bug Fixes
+### Bug fixes
 
 - Fixed an issue that caused duplicate tasks to appear
   after synchronization.
@@ -97,13 +101,13 @@ your device is offline.
 
 ---
 
-## Example 3. Administrator Update
+## Example 3. Administrator update
 
 **Product:** Visit Desk Administration  
 **Version:** 3.9.0  
 **Audience:** System administrators
 
-### Action Required
+### Action required
 
 #### Review export permissions
 
@@ -128,7 +132,7 @@ to your production environment.
 
 ---
 
-## Example 4. API Release Notes
+## Example 4. API release notes
 
 **Product:** Visit Desk API  
 **Version:** 2.4.0  
@@ -162,7 +166,7 @@ The legacy field will remain available until version 3.0.
 
 ---
 
-## My Release Notes Workflow
+## My release notes workflow
 
 1. Review completed development tasks and change requests.
 2. Identify changes that affect users.
