@@ -1,7 +1,7 @@
 (() => {
   const dialog = document.getElementById("contact-dialog");
   if (!dialog?.showModal) return;
-  const accessKey = "";
+  const accessKey = "afa404f0-f747-46e9-a018-84c76b9efe3c";
   const form = dialog.querySelector("form");
   const submit = form.querySelector('[type="submit"]');
   const status = dialog.querySelector('[role="status"]');
