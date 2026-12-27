@@ -4,7 +4,7 @@ description: "Trace a Nextcloud share ID across two API operations in an interac
 
 # API Documentation
 
-**TCLoc · Individual project**
+**University project · TCLoc · Individual work**
 
 ## Nextcloud Files · Give a reviewer temporary access
 
@@ -31,7 +31,7 @@ After a successful request, save `ocs.data.id`. If the returned value is `42`, u
 
 ### 3. Remove that share
 
-Send `DELETE /shares/42` for this example. Check the response before marking the review complete. Removing this share leaves the original file in place. Maya may still have access through another share.
+Send `DELETE /shares/42` for this example. In the JSON response, check that `ocs.meta.status` is `ok` before marking the review complete. Removing this share leaves the original file in place. Maya may still have access through another share.
 
 **Documentation decision.** I used the same file and recipient across the example so readers can follow the operation without translating between unrelated examples.
 

@@ -1,32 +1,16 @@
 ---
-description: "Compare bilingual guides for dental teams and read three excerpts from food formulation manuals."
+description: "Explore bilingual dental guides, food formulation manuals and a case study on documenting Proxima CRM."
 ---
 
 # Technical Writing
 
-My work includes bilingual online help for dental teams and three user guide excerpts for food formulation software. The final sample shows how I would document a CSV export in a fictional CRM.
+[Dental Space One](#dental-space-one) · [Food formulation guides](#food-formulation-software) · [Proxima CRM case study](#proxima-crm) · [Visit Desk sample](#visit-desk-crm-writing-sample)
 
 ## Dental Space One
 
 **Commercial project · Bilingual documentation**
 
-Dental Space One is a software platform designed to
-support collaboration between dental laboratories
-and dental professionals.
-
-I developed user documentation in English and Ukrainian
-to help users navigate the application and complete
-their daily tasks.
-
-### Project overview
-
-| Category | Details |
-|---|---|
-| Industry | Dental Technology |
-| Documentation type | Online User Guide |
-| Target audience | Dental laboratory staff and dentists |
-| Languages | English and Ukrainian |
-| My role | Technical Writer |
+I wrote the English and Ukrainian guides for Dental Space One, a platform that dentists and dental laboratories use to work together on orders.
 
 ### Documentation samples
 
@@ -79,13 +63,43 @@ This guide connects two parts of the workflow. I explain how to define the scori
 
 ## Proxima CRM
 
-**Commercial project · Web and mobile documentation**
+**Commercial project · Case study**
 
-I wrote multilingual guides for field representatives and managers. The guides covered scheduling visits, checking progress against a cycle plan and reading reports. The following example uses a fictional application and data.
+Technical Writer at Proxima Research · May 2025 – September 2026
+
+### Documenting a visit from planning to reporting
+
+Proxima CRM helps pharmaceutical field teams plan visits and track their work. I wrote multilingual guides for the web and mobile applications. My documentation covered visit scheduling, cycle plans and reporting.
+
+### Two readers, two questions
+
+A field representative planning the week needs to know which visits to schedule. A manager reviewing the same work needs to understand how much of the cycle plan the team has completed. A visit can be on the calendar without having taken place. That distinction matters when someone reads a progress report.
+
+| Reader’s question | What I documented |
+| --- | --- |
+| Which visits do I need to make this cycle? | How to read the cycle plan and check progress against it. |
+| When will I make a particular visit? | How to schedule a visit and review the schedule. |
+| How much work has the team completed? | How to use reports to compare completed visits with the plan. |
+
+### Writing and reviewing multilingual guides
+
+A useful starting point for a procedure is the screen the reader has open. For a scheduling task, that means identifying the visit and its date. For a reporting task, it means establishing the reporting period and what the figures represent.
+
+When reviewing a multilingual procedure, I check the action against the interface for that platform and language. I also check the expected result. For example, a scheduling procedure should end with a visit on the schedule. A reader should never have to infer that the visit counts as completed.
+
+### Editorial takeaway
+
+The most useful distinction in this workflow is between a plan, a scheduled action and a recorded result. I use those terms deliberately so that readers know what they can conclude from each screen.
+
+This case study summarizes my work without reproducing internal guides, screenshots or customer data.
+
+---
 
 ## Visit Desk · CRM writing sample
 
-I created this example for a fictional CRM to show how a team lead can catch an incomplete export before sending a monthly report.
+**Independent sample · Fictional CRM**
+
+Visit Desk is a fictional product. This exercise shows how a team lead can catch an incomplete export before sending a monthly report.
 
 ### Export completed visits for a monthly review
 
@@ -97,7 +111,7 @@ Your manager needs a list of completed visits for June. The list spans several p
 2. Set **Visit date** from **1 June 2026** through **30 June 2026**.
 3. Select **Status → Completed**, then **Apply**.
 4. Check the total above the list. If it says **38 results**, expect 38 records in the file, even if the first page shows only 25.
-5. Select **Export CSV**. Confirm the number of visits and select **Download**.
+5. Select **Export CSV**. If the count matches the list total, select **Download**. Otherwise, cancel and check the filters.
 6. Open the downloaded file in a spreadsheet. Choose UTF-8 if prompted and import **Visit ID** as text to preserve leading zeros.
 
 **Check your export.** The file should contain 38 data rows plus the header for this example. Check that all dates fall in June and every status is Completed.

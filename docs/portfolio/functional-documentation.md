@@ -4,7 +4,7 @@ description: "Trace a user story through business rules, acceptance criteria and
 
 # Business & Functional Documentation
 
-**Independent writing sample · Feature specification**
+**Independent sample · Feature specification**
 
 ## Visit Desk · Export filtered visits
 
@@ -33,7 +33,7 @@ description: "Trace a user story through business rules, acceptance criteria and
 
 What if the result set changes between confirmation and download? I would ask the product owner whether to use a snapshot or ask the user to confirm the new count. I would add a concurrency test once that decision is recorded.
 
-[Read the tests](software-testing.md) · [Read the user guide](technical-writing.md)
+[Read the tests](software-testing.md) · [Read the user guide](technical-writing.md#export-completed-visits-for-a-monthly-review)
 
 ---
 

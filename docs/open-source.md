@@ -18,7 +18,7 @@ I edit English guides on GitHub and translate documentation into Ukrainian in Cr
 [Read Rocky Linux documentation in Ukrainian](https://docs.rockylinux.org/uk/)
 
 [Rocky Linux Documentation](https://docs.rockylinux.org/){ .portfolio-button }
-[View My Contributions](https://github.com/rocky-linux/documentation/pulls?q=is%3Apr+author%3Agannazhyrnova+is%3Amerged){ .portfolio-button .outline-button }
+[View my contributions](https://github.com/rocky-linux/documentation/pulls?q=is%3Apr+author%3Agannazhyrnova+is%3Amerged){ .portfolio-button .outline-button }
 
 ---
 
@@ -30,7 +30,7 @@ I edit English guides on GitHub and translate documentation into Ukrainian in Cr
 
 :material-file-document-edit-outline:
 
-### Technical Editing
+### Technical editing
 
 Reviewing technical content for clarity, accuracy,
 readability, grammar, and consistency.
@@ -41,7 +41,7 @@ readability, grammar, and consistency.
 
 :material-translate:
 
-### Ukrainian Localization
+### Ukrainian localization
 
 Translating English-language technical documentation
 into Ukrainian using Crowdin.
@@ -52,7 +52,7 @@ into Ukrainian using Crowdin.
 
 :material-source-pull:
 
-### Docs as Code
+### Docs as code
 
 Working with Markdown files, Git branches,
 GitHub pull requests, and collaborative
@@ -180,14 +180,14 @@ identify which branch should be active.
 I use Crowdin to translate Rocky Linux documentation
 from English into Ukrainian.
 
-My approach to technical translation includes:
+My review checklist covers both language and formatting.
 
-- Understanding the technical context before translating.
-- Maintaining consistent terminology.
-- Preserving commands, code examples, and file paths.
-- Adapting sentence structures to natural Ukrainian.
-- Reviewing translations for completeness and readability.
-- Preserving Markdown formatting and document structure.
+- Does the translation describe the same action as the English source?
+- Are technical terms consistent across related pages?
+- Are commands, code examples and file paths unchanged?
+- Does the wording sound natural in Ukrainian?
+- Are all steps, warnings and examples present?
+- Does the Markdown preserve the original structure?
 
 [Explore localization samples](portfolio/localization.md){ .portfolio-button }
 

@@ -17,7 +17,7 @@ What happens after AI produces a first draft? In this eight-part LinkedIn series
 <li><strong>8</strong> Published articles</li>
 </ul>
 
-For a closer look at verification, start with [Part 3](https://www.linkedin.com/pulse/part-three-new-review-procedures-anna-zhyrnova-46tnf). For workload and productivity, see [Part 5](https://www.linkedin.com/pulse/part-5-increased-productivity-anna-zhyrnova-luv2f).
+For a closer look at review procedures, start with [Part 3](https://www.linkedin.com/pulse/part-three-new-review-procedures-anna-zhyrnova-46tnf). For workload and productivity, see [Part 5](https://www.linkedin.com/pulse/part-5-increased-productivity-anna-zhyrnova-luv2f).
 
 <div class="expertise-grid portfolio-grid" markdown>
 

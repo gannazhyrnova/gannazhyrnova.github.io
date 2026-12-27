@@ -220,7 +220,7 @@ I corrected subject–verb agreement in “file contains” and “application k
 
 ## Editing a support article
 
-**Independent writing sample · Visit Desk**
+**Independent sample · Visit Desk**
 
 A team lead has downloaded a monthly report that looks incomplete. The draft mixes permissions, export scope and spreadsheet settings. My goal is to help the reader decide whether the file is safe to send.
 

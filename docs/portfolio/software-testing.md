@@ -4,11 +4,11 @@ description: "Inspect six manual tests and a simulated defect report for a filte
 
 # Software Testing
 
-**Independent writing sample · Test design**
+**Independent sample · Test design**
 
 ## Test a filtered CSV export
 
-**Scope** · Fictional Visit Desk release. These are designed tests. The defect below is simulated.
+**Scope** · Fictional Visit Desk release. I designed these tests for the export feature. The defect report is a simulation.
 
 **Fixture** · In a test workspace, create 38 completed June visits with IDs 0001–0038, one cancelled June visit and one completed visit on 1 July. Include a record on each June boundary. Use 25 rows per page. Give the lead export access and the viewer read access only.
 
@@ -17,9 +17,9 @@ description: "Inspect six manual tests and a simulated defect report for a filte
 | T01 | As lead, filter June by Completed. Export from page 2. | IDs 0001–0038 each appear once. The file has one header. |
 | T02 | Check the boundary dates in T01. | Both June boundaries appear. The July visit and cancelled visit are absent. |
 | T03 | Choose a month with no visits. | The total is zero. Export is disabled and no file is created. |
-| T04 | As viewer, open the same list. | Export is disabled. The explanation identifies the missing permission. |
-| T05 | Set a visit note to `Київ, центр`. Import the CSV as UTF-8. | The full note occupies one cell. Adjacent columns remain aligned. |
-| T06 | Open confirmation and choose Cancel. | No file downloads. The list and filters remain unchanged. |
+| T04 | As the viewer, open the filtered June list from T01. | Export is disabled. The explanation identifies the missing permission. |
+| T05 | As the lead, set a matching visit’s note to `Київ, центр`. Export the list and import the CSV as UTF-8. | The full note occupies one cell. Adjacent columns remain aligned. |
+| T06 | As the lead, select Export CSV for the June list, then select Cancel. | No file downloads. The list and filters remain unchanged. |
 
 ## Sample defect · Export contains only the visible page
 

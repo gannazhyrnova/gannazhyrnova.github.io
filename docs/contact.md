@@ -7,9 +7,7 @@ hide:
 
 # Let's Connect
 
-I'm open to new professional opportunities, freelance
-projects, and international collaboration in technical
-communication, documentation, and localization.
+I’m available for remote roles and freelance projects in technical writing, editing and English-to-Ukrainian localization.
 
 <div class="expertise-grid" markdown>
 

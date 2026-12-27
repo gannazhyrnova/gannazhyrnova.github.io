@@ -6,7 +6,7 @@ description: "Follow the same task in two languages and see how I handle interfa
 
 ## Dental Space One
 
-**Commercial Project · English & Ukrainian**
+**Commercial project · English & Ukrainian**
 
 I developed bilingual user documentation for Dental
 Space One, a software platform for dental laboratories
@@ -36,7 +36,7 @@ of the software interface in both languages.
 
 ---
 
-**English → Ukrainian · Original sample**
+**Independent sample · English → Ukrainian**
 
 ## Localizing a CSV export for Ukrainian users
 

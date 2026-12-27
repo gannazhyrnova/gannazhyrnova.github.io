@@ -30,7 +30,7 @@ I’m a tekom-certified technical communicator with 18+ years of experience docu
 
 *Technical Writer*
 
-Wrote guides for employees and customers using the web and mobile versions of Proxima CRM. Documented visit scheduling, cycle planning and reporting in a multilingual product environment.
+Wrote guides for employees and customers using the web and mobile versions of Proxima CRM. Documented visit scheduling, cycle planning and reporting in a multilingual product environment. [Read the Proxima CRM case study](portfolio/technical-writing.md#proxima-crm).
 
 </div>
 
@@ -156,7 +156,7 @@ Wrote user and administrator manuals and documented testing procedures.
 
 ## Open source
 
-I edit English documentation for Rocky Linux on GitHub and translate it into Ukrainian in Crowdin.
+As of December 27, 2026, the Rocky Linux documentation team had merged [245 of my pull requests](open-source.md#selected-contributions). I edit English guides and translate documentation into Ukrainian using Crowdin.
 
 [Review my contributions](open-source.md)
 

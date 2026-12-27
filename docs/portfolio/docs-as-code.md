@@ -4,7 +4,7 @@ description: "Explore the Docker Wiki review process and the publishing workflow
 
 # Docs as Code
 
-**TCLoc · Team project and individual workflow**
+**University project · TCLoc · Team documentation**
 
 ## Docker documentation · Review a task as a new user
 
@@ -24,7 +24,7 @@ The checklist below illustrates how I would review a tutorial. The linked issues
 
 ## Building this portfolio
 
-**Individual project · Markdown, MkDocs Material and GitHub Actions**
+**Personal project · Markdown, MkDocs Material and GitHub Actions**
 
 A change to the English version of a bilingual guide can affect two pages here. Keeping the source in Git lets me find both references, review them together and publish the update in one commit.
 

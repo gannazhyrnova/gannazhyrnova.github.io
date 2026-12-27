@@ -6,7 +6,7 @@ hide:
 
 # Portfolio
 
-Start with a [bilingual user guide](portfolio/technical-writing.md#dental-space-one), [my edits to Rocky Linux documentation](open-source.md) or [an API reference](portfolio/api-documentation.md).
+Start with the [Proxima CRM case study](portfolio/technical-writing.md#proxima-crm), a [bilingual user guide](portfolio/technical-writing.md#dental-space-one), [my edits to Rocky Linux documentation](open-source.md) or [an API reference](portfolio/api-documentation.md).
 
 The collection includes commercial work, open-source contributions and university projects. The Visit Desk examples follow one fictional CRM feature from requirements through testing, documentation and training.
 
@@ -14,11 +14,11 @@ The collection includes commercial work, open-source contributions and universit
 
 <div class="expertise-card" markdown>
 
-**Commercial work**
+**Commercial project**
 
 ### Technical Writing
 
-Compare bilingual guides for dental teams and read three excerpts from food formulation manuals.
+See how I documented Proxima CRM, compare bilingual dental guides and read food formulation manuals.
 
 [Read user guides →](portfolio/technical-writing.md)
 
@@ -26,7 +26,7 @@ Compare bilingual guides for dental teams and read three excerpts from food form
 
 <div class="expertise-card" markdown>
 
-**Editing samples**
+**Open source & independent work**
 
 ### Technical Editing & Proofreading
 
@@ -38,7 +38,7 @@ Compare eight short edits and a full support article, with the reasoning behind 
 
 <div class="expertise-card" markdown>
 
-**English → Ukrainian**
+**Commercial & independent work**
 
 ### Localization & Translation
 
@@ -50,7 +50,7 @@ Follow the same task in two languages and see how I handle interface labels and 
 
 <div class="expertise-card" markdown>
 
-**Writing samples**
+**Independent sample**
 
 ### Release Notes
 
@@ -62,9 +62,9 @@ See how release notes change for mobile users, administrators and developers.
 
 <div class="expertise-card" markdown>
 
-**Team and personal projects**
+**University & personal projects**
 
-### Docs as Code
+### Docs as code
 
 Explore the Docker Wiki review process and the publishing workflow behind this site.
 
@@ -86,7 +86,7 @@ Trace a Nextcloud share ID across two API operations in an interactive OpenAPI r
 
 <div class="expertise-card" markdown>
 
-**Case study**
+**Independent sample**
 
 ### Knowledge Management
 
@@ -98,7 +98,7 @@ See how a help center routes three different support questions about CSV exports
 
 <div class="expertise-card" markdown>
 
-**Training sample**
+**Independent sample**
 
 ### Instructional Design
 
@@ -110,7 +110,7 @@ Try a five-minute lesson on detecting missing records in a monthly report.
 
 <div class="expertise-card" markdown>
 
-**Testing sample**
+**Independent sample**
 
 ### Software Testing
 
@@ -122,7 +122,7 @@ Inspect six manual tests and a simulated defect report for a filtered export.
 
 <div class="expertise-card" markdown>
 
-**Case study**
+**Independent sample**
 
 ### Business & Functional Documentation
 

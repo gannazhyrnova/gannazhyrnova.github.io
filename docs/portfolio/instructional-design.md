@@ -4,7 +4,7 @@ description: "Try a five-minute lesson on detecting missing records in a monthly
 
 # Instructional Design
 
-**Independent writing sample · Five-minute lesson**
+**Independent sample · Five-minute lesson**
 
 ## Can you trust this monthly report?
 
@@ -38,7 +38,7 @@ A new list shows 52 completed visits. The file has 53 rows including the header,
 
 **Pass criteria** · The learner explains why the count matches and rejects the file because the status falls outside the requested scope.
 
-[Open the job aid](technical-writing.md)
+[Open the job aid](technical-writing.md#export-completed-visits-for-a-monthly-review)
 
 ---
 

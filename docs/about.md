@@ -7,11 +7,15 @@ hide:
 
 # About Me
 
-I’m a technical writer based in Kyiv, Ukraine. I’ve worked as the only writer on a product and as part of teams of developers, testers and subject matter experts.
+I’m a technical writer based in Kyiv, Ukraine. I’ve worked as the sole writer on a product and alongside other writers, developers, testers and subject matter experts.
 
 ## How I work
 
-I start by doing the task. If a button is missing, I check the account permissions and product configuration before I write the first step. My experience in software testing and user support helps me anticipate where readers may get stuck.
+**Understand the task.** I ask product specialists what the reader needs to accomplish, then try the workflow myself. If a button is missing, I check the account permissions and product settings before writing the first step.
+
+**Write for the reader’s role.** A field representative needs to plan the next visit. A manager needs to see how the team is progressing. In [Proxima CRM](portfolio/technical-writing.md#proxima-crm), those questions lead to different parts of the documentation.
+
+**Test and maintain the guide.** I follow the instructions from the reader’s starting point and compare the result with what the guide promises. When a release changes a workflow, I revisit the affected steps, labels and troubleshooting advice. My experience in testing and user support helps me spot assumptions that can leave readers stuck.
 
 For example, when a formulator changes the size of a batch, the software can adjust one ingredient or all of them. In [Convert Quantity](portfolio/technical-writing.md#convert-quantity), I separated those paths so readers can choose the right procedure before they change a recipe.
 

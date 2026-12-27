@@ -4,23 +4,11 @@ description: "See how release notes change for mobile users, administrators and 
 
 # Release Notes
 
-Release notes help users understand what has changed,
-how those changes affect their workflows, and whether
-they need to take any action.
+**Independent sample · Release notes**
 
-My experience includes preparing release notes for
-web and mobile applications, enterprise software,
-and CRM systems.
+I write release notes for web and mobile applications. Field representatives need to know what they can do after an update. Administrators need to know which settings to review, and developers need to know whether an integration will still work.
 
-I work with development teams, product managers,
-and QA engineers to identify user-facing changes,
-verify functionality, and communicate updates
-in clear, accessible language.
-
-The following examples use fictional product names
-and illustrative release information.
-
----
+These four examples use fictional products and release details.
 
 ## Example 1. Web application
 
@@ -47,10 +35,7 @@ in the confirmation window.
 
 #### Bulk task assignment
 
-Team managers can now assign multiple tasks to an
-employee in a single operation.
-
-Previously, managers had to update each task individually.
+Managers can now assign several tasks to one employee at once.
 
 ### Bug fixes
 
@@ -122,7 +107,7 @@ To review permissions:
 
 1. Open **Administration**.
 2. Select **Roles and Permissions**.
-3. Open the required role.
+3. Select the role you want to review.
 4. Review the **Export CSV** permission.
 5. Enable the permission for authorized users.
 6. Select **Save**.
@@ -179,4 +164,4 @@ The legacy field will remain available until version 3.0.
 
 ---
 
-[Back to Portfolio](../portfolio.md){ .portfolio-button }
+[All work samples](../portfolio.md){ .portfolio-button }

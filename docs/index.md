@@ -15,7 +15,7 @@ hide:
 
 <div class="certification-status">Technical Communicator (tekom) · Professional Level</div>
 
-<p class="hero-description">I’ve spent 18+ years writing software guides for users and administrators. My work includes bilingual help for dental teams and documentation for pharmaceutical CRM and government systems.</p>
+<p class="hero-description">I have 18+ years of experience documenting enterprise software, pharmaceutical CRM applications and government information systems. I write user and administrator guides, online help and multilingual documentation for people who use these systems every day.</p>
 
 <div class="hero-buttons" markdown="block">
 
@@ -38,6 +38,8 @@ alt="Anna Zhyrnova, Technical Writer">
 
 <h2 class="section-title">Featured projects</h2>
 
+[Proxima CRM case study](portfolio/technical-writing.md#proxima-crm) · How I documented visit planning and reporting for field teams and managers.
+
 <div class="expertise-grid" markdown>
 
 <div class="expertise-card" markdown>
@@ -46,7 +48,7 @@ alt="Anna Zhyrnova, Technical Writer">
 
 ### [Dental Space One](portfolio/technical-writing.md#dental-space-one)
 
-**Commercial Project**
+**Commercial project**
 
 Bilingual user documentation for a dental laboratory
 management platform, available in English and Ukrainian.
@@ -61,7 +63,7 @@ management platform, available in English and Ukrainian.
 
 ### [Rocky Linux](open-source.md)
 
-**Open Source**
+**Open source**
 
 Technical editing, documentation review, and Ukrainian
 translation for an international open-source community.
@@ -171,7 +173,7 @@ e-learning scenarios, and educational content.
 
 <div class="contact-section" markdown>
 
-## Let's Connect
+## Let’s connect
 
 Based in Kyiv, Ukraine.
 

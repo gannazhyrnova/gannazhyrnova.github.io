@@ -4,7 +4,7 @@ description: "See how a help center routes three different support questions abo
 
 # Knowledge Management
 
-**Independent writing sample · Help center design**
+**Independent sample · Help center design**
 
 ## Organize help for visit exports
 
@@ -12,8 +12,8 @@ Three people search for “CSV”. A team lead needs a report, an administrator 
 
 | Reader’s question | Destination | Suggested search terms |
 | --- | --- | --- |
-| How do I download June visits? | [Export filtered visits](technical-writing.md) | download, spreadsheet, monthly report |
-| Why is Export CSV unavailable? | Check export access, below | disabled, greyed out, permissions |
+| How do I download June visits? | [Export filtered visits](technical-writing.md#export-completed-visits-for-a-monthly-review) | download, spreadsheet, monthly report |
+| Why is Export CSV unavailable? | Check export access, below | disabled, grayed out, permissions |
 | Why did I get only 25 rows? | Check missing records, below | first page, incomplete, missing visits |
 
 ### Check export access
