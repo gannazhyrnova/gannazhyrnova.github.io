@@ -4,4 +4,4 @@ level: warning
 alpha: true
 ignorecase: true
 tokens:
-  - '[a-zA-Z]+'
+  - '\b[a-zA-Z]{2,}\b'

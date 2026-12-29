@@ -51,3 +51,5 @@ vale docs README.md
 ```
 
 The generated external-links.md file is temporary. Delete it after checking.
+
+LinkedIn sometimes returns HTTP 999 to automated clients. These URLs remain in the report for manual review. Only this response from www.linkedin.com is downgraded to a warning. A 404 or a timeout still fails the check.

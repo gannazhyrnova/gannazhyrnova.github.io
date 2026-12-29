@@ -48,8 +48,15 @@ jobs:
         run: python scripts/check_links.py
       - name: Check external links with Lychee
         if: always() && steps.local.outcome != 'skipped' && hashFiles('external-links.md') != ''
+        id: external
         uses: lycheeverse/lychee-action@v2
         with:
           lycheeVersion: v0.24.2
           args: --no-progress --max-concurrency 4 --timeout 20 --max-retries 2 external-links.md
-          fail: true
+          fail: false
+          output: link-report.md
+      - name: Distinguish blocked LinkedIn requests from broken links
+        if: steps.external.outcome == 'success'
+        env:
+          CHECK_STATUS: ${{ steps.external.outputs.exit_code }}
+        run: python scripts/link_status.py
