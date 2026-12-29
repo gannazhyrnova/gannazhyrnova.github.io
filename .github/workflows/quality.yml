@@ -1,0 +1,55 @@
+name: Documentation checks
+
+on:
+  push:
+  schedule:
+    - cron: '17 6 * * 0'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  prose:
+    name: English prose and terminology
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Install Vale
+        run: |
+          curl -fsSL --retry 3 https://github.com/vale-cli/vale/releases/download/v3.12.0/vale_3.12.0_Linux_64-bit.tar.gz | tar -xz -C "$RUNNER_TEMP" vale
+          "$RUNNER_TEMP/vale" --version
+      - name: Check prose and verify that the rules are active
+        run: |
+          printf 'Github in order to test the the rules.\n' > probe.md
+          "$RUNNER_TEMP/vale" --no-exit --output=JSON probe.md > probe.txt
+          for rule in Products Concise Repeated; do grep -F "Portfolio.$rule" probe.txt; done
+          rm probe.md
+          "$RUNNER_TEMP/vale" docs README.md
+
+  links:
+    name: Site links and anchors
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - run: python -m pip install -r requirements.txt
+      - run: python -m mkdocs build --strict
+      - name: Check internal links and list external destinations
+        id: local
+        run: python scripts/check_links.py
+      - name: Check external links with Lychee
+        if: always() && steps.local.outcome != 'skipped' && hashFiles('external-links.md') != ''
+        uses: lycheeverse/lychee-action@v2
+        with:
+          lycheeVersion: v0.24.2
+          args: --no-progress --max-concurrency 4 --timeout 20 --max-retries 2 external-links.md
+          fail: true

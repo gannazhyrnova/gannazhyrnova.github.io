@@ -42,6 +42,16 @@ A change to the English version of a bilingual guide can affect two pages here. 
 3. Push the reviewed changes to `main`. GitHub Actions installs the dependencies, builds the site and deploys it to GitHub Pages.
 4. Open the [workflow history](https://github.com/gannazhyrnova/gannazhyrnova.github.io/actions) and verify the published page.
 
+### Automated checks
+
+An article can move long after I publish the page that links to it. My [documentation checks](https://github.com/gannazhyrnova/gannazhyrnova.github.io/actions/workflows/quality.yml) run on every push and every Sunday, even when the portfolio has not changed.
+
+After building the site, I check that internal links point to existing pages, files and headings. Lychee checks external URLs. If a server rejects an automated request, I verify the destination in a browser before replacing the link.
+
+Vale checks product names and flags repeated words and lengthy phrases. I review suggestions in context because a proofreading exercise may deliberately include the original error.
+
+[View the workflow](https://github.com/gannazhyrnova/gannazhyrnova.github.io/blob/main/.github/workflows/quality.yml) · [Inspect the Vale rules](https://github.com/gannazhyrnova/gannazhyrnova.github.io/tree/main/styles/Portfolio)
+
 ### Local checks
 
 From the project root, with the Python environment active, I use these checks before a commit.

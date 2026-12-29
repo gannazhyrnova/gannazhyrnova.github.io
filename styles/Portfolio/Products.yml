@@ -1,0 +1,11 @@
+extends: substitution
+message: "Use '%s' instead of '%s'."
+level: error
+ignorecase: false
+swap:
+  'Github|Git Hub': GitHub
+  'Mkdocs|Mk Docs': MkDocs
+  'Rocky linux|RockyLinux': Rocky Linux
+  'NextCloud|Next Cloud': Nextcloud
+  'OpenApi|Open API': OpenAPI
+  'Java Script|Javascript': JavaScript

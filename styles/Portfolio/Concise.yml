@@ -1,0 +1,11 @@
+extends: substitution
+message: "Consider '%s' instead of '%s'."
+level: warning
+ignorecase: true
+swap:
+  'in order to': to
+  'at this point in time': now
+  'due to the fact that': because
+  'prior to': before
+  'in the event that': if
+  'has the ability to': can

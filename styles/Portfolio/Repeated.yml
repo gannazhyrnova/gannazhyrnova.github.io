@@ -1,0 +1,7 @@
+extends: repetition
+message: "Check the repeated word '%s'."
+level: warning
+alpha: true
+ignorecase: true
+tokens:
+  - '[a-zA-Z]+'

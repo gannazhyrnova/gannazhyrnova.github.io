@@ -28,3 +28,26 @@ Open [the local preview](http://127.0.0.1:8000/). Edit Markdown in `docs/`, navi
 ## Build and publish
 
 Run `.\.venv\Scripts\python.exe -m mkdocs build --strict` before pushing. The [GitHub Actions workflow](.github/workflows/pages.yml) builds and deploys the site to GitHub Pages on pushes to `main`.
+
+
+## Documentation quality checks
+
+[Documentation checks](.github/workflows/quality.yml) runs on every push, on Sundays at 06:17 UTC and on demand. It runs independently of deployment so a remote outage cannot block publishing.
+
+- **Internal links.** After a strict MkDocs build, [the link checker](scripts/check_links.py) resolves local destinations and HTML anchors, including links to images and downloadable files.
+- **External links.** Lychee checks the deduplicated list of external links from the built pages. The Nextcloud project has a separate deployment on the same domain. The inventory in the job log maps each URL to its source pages.
+- **English prose.** Vale checks Markdown in docs and this README against [portfolio rules](styles/Portfolio). Product naming errors fail the job. Repeated words and wordy phrases prompt review. Preserve intentional examples of original wording.
+
+### Investigate a failure
+
+Open [Documentation checks](https://github.com/gannazhyrnova/gannazhyrnova.github.io/actions/workflows/quality.yml) and select the failed run. Review the job log and Lychee summary. Check a reported URL in a signed-out browser before changing it. A blocked request or rate limit can prevent verification even when a link works. Re-run the job after a temporary outage. For email alerts, enable failed workflow notifications in your GitHub account settings.
+
+After building locally, run these commands from the repository root with Python 3.13, Vale and Lychee installed.
+
+```powershell
+python scripts/check_links.py
+lychee external-links.md
+vale docs README.md
+```
+
+The generated external-links.md file is temporary. Delete it after checking.
