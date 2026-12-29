@@ -177,8 +177,7 @@ e-learning scenarios, and educational content.
 
 Based in Kyiv, Ukraine.
 
-Available for remote opportunities, freelance projects,
-and international collaboration.
+Available for remote part-time work, freelance assignments and one-off projects.
 
 [Contact Me](contact.md){ .portfolio-button }
 [View GitHub](https://github.com/gannazhyrnova){ .portfolio-button .outline-button }

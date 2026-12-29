@@ -1,5 +1,5 @@
 ---
-description: "Contact Anna Zhyrnova in Kyiv about remote technical writing, editing, training and English-to-Ukrainian localization projects."
+description: "Contact Anna Zhyrnova for remote part-time work or one-off projects in writing, editing, AI content review and Ukrainian localization."
 hide:
   - navigation
   - toc
@@ -7,7 +7,7 @@ hide:
 
 # Let's Connect
 
-I’m available for remote roles and freelance projects in technical writing, editing and English-to-Ukrainian localization.
+I’m available for remote part-time work and freelance projects, from a one-off proofreading assignment to ongoing documentation support.
 
 <div class="expertise-grid" markdown>
 
@@ -17,7 +17,7 @@ I’m available for remote roles and freelance projects in technical writing, ed
 
 ### Email
 
-For project inquiries and job opportunities, write to
+For a project or part-time role, write to
 
 [ann.zhirnova@gmail.com](mailto:ann.zhirnova@gmail.com)
 
@@ -61,8 +61,7 @@ open-source contributions, and repositories.
 |---|---|
 | **Location** | Kyiv, Ukraine |
 | **Work arrangement** | Remote |
-| **Employment type** | Full-time, part-time, contract, freelance |
-| **Availability** | Open to new opportunities |
+| **Engagements** | Part-time roles, freelance contracts and one-off projects |
 | **Languages** | Ukrainian (native), English |
 | **Business travel** | Available for occasional business trips |
 
@@ -70,15 +69,19 @@ open-source contributions, and repositories.
 
 ## How I can help
 
-- **Technical writing** · User guides, release notes and API references.
-- **Editing and localization** · English technical editing and English-to-Ukrainian translation.
-- **Knowledge management and training** · Help centers, tutorials and training materials.
+- **[Technical writing](portfolio/technical-writing.md)** · Write user guides, release notes and API references.
+- **[Technical editing and proofreading](portfolio/technical-editing.md)** · Improve instructions and check final proofs against UI labels and style sheets.
+- **[Academic editing](portfolio/academic-editing.md)** · Clarify research findings and flag unsupported conclusions.
+- **[Technical publishing and peer review](portfolio/technical-publishing.md)** · Review chapters, worked examples and exercises.
+- **[AI content review](portfolio/ai-content-review.md)** · Check generated answers against product requirements.
+- **[English-to-Ukrainian localization](portfolio/localization.md)** · Translate guides, interface strings and recovery messages.
+- **[Knowledge management](portfolio/knowledge-management.md) and [training](portfolio/instructional-design.md)** · Organize help centers and develop tutorials.
 
 <div class="contact-section" markdown>
 
 ## Interested in working together?
 
-Tell me about your product, your readers and the first task they need to complete.
+Tell me what you need, who will read it and when it’s due. For editing projects, an approximate word count helps me estimate the work.
 
 [Contact Me](mailto:ann.zhirnova@gmail.com){ .portfolio-button }
 [View Resume](resume.md){ .portfolio-button .outline-button }

@@ -1,5 +1,5 @@
 ---
-description: "Compare eight short edits and a full support article, with the reasoning behind each change."
+description: "Review a corrected page proof, eight short edits and a full support article with editorial notes."
 hide:
   - toc
 ---
@@ -8,9 +8,35 @@ hide:
 
 A reader following a procedure needs to know what to do, what the software will do next, and how to tell whether the task worked. Eight short examples and a [full editing exercise](#editing-a-support-article) show how I approach those questions.
 
-The first example uses wording from a Git documentation draft. The other examples are editing exercises created for this portfolio. The CRM examples use Visit Desk, a fictional product.
+The first numbered example uses wording from a Git documentation draft. The other examples are editing exercises created for this portfolio. The CRM examples use Visit Desk, a fictional product.
 
 [See my merged Rocky Linux edits](../open-source.md)
+
+## Final proof check
+
+**Independent sample · Final check before publication**
+
+The layout editor has supplied a page proof and a style sheet. The approved interface label is **Save draft**. Figure 4 shows the saved draft. The recovery procedure starts on page 18.
+
+**Page proof**
+
+> Select Save Draft to save you’re changes. The draft appears in in the sidebar (see Figure 3). If the draft is missing, follow the steps on page 81.
+
+**Corrected proof**
+
+> Select **Save draft** to save your changes. The draft appears in the sidebar (see Figure 4). If the draft is missing, follow the steps on page 18.
+
+| Correction | Check |
+| --- | --- |
+| Save Draft → **Save draft** | Match the button’s capitalization and apply the style for controls. |
+| you’re → your | Use the possessive before “changes.” |
+| in in → in | Remove the duplicate word. |
+| Figure 3 → Figure 4 | Match the reference to the correct illustration. |
+| 81 → 18 | Verify the page number against the recovery procedure. |
+
+**Handoff to layout.** Recheck the two references after pagination. If the text moves, update the page number before exporting the final PDF.
+
+[See a full chapter review](technical-publishing.md) · [Discuss a proofreading project](../contact.md)
 
 ## 1. Eliminating redundancy
 

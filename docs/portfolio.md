@@ -1,5 +1,5 @@
 ---
-description: "Browse ten areas of work, including commercial help, technical editing, API documentation, Ukrainian localization, training and testing."
+description: "Explore software documentation, technical and academic editing, chapter reviews, AI content validation and Ukrainian localization."
 hide:
   - toc
 ---
@@ -8,7 +8,9 @@ hide:
 
 Start with the [Proxima CRM case study](portfolio/technical-writing.md#proxima-crm), a [bilingual user guide](portfolio/technical-writing.md#dental-space-one), [my edits to Rocky Linux documentation](open-source.md) or [an API reference](portfolio/api-documentation.md).
 
-The collection includes commercial work, open-source contributions and university projects. The Visit Desk examples follow one fictional CRM feature from requirements through testing, documentation and training.
+For editorial work, see a [research abstract](portfolio/academic-editing.md), a [technical chapter review](portfolio/technical-publishing.md) or an [AI response review](portfolio/ai-content-review.md).
+
+The collection includes commercial work, open-source contributions, university projects and independent samples. The Visit Desk examples follow one fictional CRM feature from requirements through testing, documentation and training.
 
 <div class="expertise-grid portfolio-grid" markdown>
 
@@ -30,7 +32,7 @@ See how I documented Proxima CRM, compare bilingual dental guides and read food 
 
 ### Technical Editing & Proofreading
 
-Compare eight short edits and a full support article, with the reasoning behind each change.
+Compare short edits, review a support article and inspect a page proof for errors before publication.
 
 [Compare editing examples →](portfolio/technical-editing.md)
 
@@ -42,9 +44,45 @@ Compare eight short edits and a full support article, with the reasoning behind 
 
 ### Localization & Translation
 
-Follow the same task in two languages and see how I handle interface labels and Ukrainian plurals.
+Compare bilingual guides and see how I handle mobile alerts, placeholders and Ukrainian plurals.
 
 [Explore localization samples →](portfolio/localization.md)
+
+</div>
+
+<div class="expertise-card" markdown>
+
+**Independent sample**
+
+### Scientific & Academic Editing
+
+Check a research abstract against the underlying counts and see which questions I would return to the author.
+
+[Compare the abstracts →](portfolio/academic-editing.md)
+
+</div>
+
+<div class="expertise-card" markdown>
+
+**Independent sample**
+
+### Technical Publishing & Peer Review
+
+Follow a chapter review from an incorrect order count to a revised example and answer key.
+
+[Read the reviewer’s report →](portfolio/technical-publishing.md)
+
+</div>
+
+<div class="expertise-card" markdown>
+
+**Independent sample**
+
+### AI Content Review & Validation
+
+Check a support answer against product rules and see which claims could leave an invitation active.
+
+[Review the AI response →](portfolio/ai-content-review.md)
 
 </div>
 

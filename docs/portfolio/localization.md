@@ -36,6 +36,34 @@ of the software interface in both languages.
 
 ---
 
+## Mobile alerts in Ukrainian
+
+**Independent sample · English → Ukrainian**
+
+A fictional mobile app lets field staff save inspection reports offline. A saved report can still be waiting to upload. The Ukrainian text needs to tell the user where the report is and whether to take action.
+
+| UI element | English | Ukrainian |
+| --- | --- | --- |
+| Offline alert | Report saved on this device. | Звіт збережено на цьому пристрої. |
+| Pending status | Waiting for a connection | Очікування з’єднання |
+| Error | Couldn’t upload “{title}”. Your copy is still on this device. | Не вдалося надіслати звіт «{title}». Копія залишилася на цьому пристрої. |
+| Retry button | Try again | Повторити |
+| Success | Report uploaded | Звіт надіслано |
+
+**Terminology decision.** I used *збережено* for a local save and *надіслано* for a completed transfer. Using *збережено* in both states could lead an inspector to assume the office already has the report.
+
+**Developer query.** Does the app retry automatically when the connection returns? Until that behavior is confirmed, the pending status makes no promise about what happens next.
+
+**Checks before release**
+
+1. Substitute *Огляд обладнання, дільниця № 12* for `{title}`. Check that the title appears once and the quotation marks remain paired.
+2. On a narrow screen, increase the text size and check that the retry button remains visible below the error.
+3. Verify that the success message appears only after the server confirms receipt.
+
+[Discuss a localization project](../contact.md)
+
+---
+
 **Independent sample · English → Ukrainian**
 
 ## Localizing a CSV export for Ukrainian users
